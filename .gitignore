@@ -1,0 +1,12 @@
+# Archivos temporales de Code Runner
+tempCodeRunnerFile.py
+
+# Entorno virtual
+.venv/
+
+# Configuración local del editor
+.vscode/
+
+# Caché de Python
+__pycache__/
+*.pyc
