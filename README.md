@@ -36,6 +36,8 @@ Mantiene un portafolio de acciones en los porcentajes deseados. Dado el valor de
 Requiere Python 3.9 o superior.
 
 ```bash
+python -m venv .venv
+source .venv/bin/activate  # en Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python main.py
 ```
